@@ -4,4 +4,4 @@ Disallow: /scripts/
 # data/sales.json 은 페이지가 화면을 그리는 데 쓰는 파일이라 막지 않습니다
 # (막으면 검색 로봇이 빈 목록을 보게 됩니다).
 
-Sitemap: https://yeoby1224.github.io/korea-sale-moa/sitemap.xml
+Sitemap: https://sale.yeobylab.com/sitemap.xml

@@ -110,7 +110,7 @@ cron 예시(매일 07:30):
 * `title` / `description` / `og:*` / `canonical` / JSON-LD, `robots.txt`, `sitemap.xml`
 * 본문 콘텐츠(행사 141건)와 자체 디자인, 모바일 대응
 
-주소·문의 메일은 이미 실제 값으로 들어가 있습니다: `https://yeoby1224.github.io/korea-sale-moa`
+주소·문의 메일은 이미 실제 값으로 들어가 있습니다: `https://sale.yeobylab.com`
 (`index.html`·`about.html`·`privacy.html`·`sitemap.xml`·`robots.txt`) 와 `lsyibbo@gmail.com`.
 다른 주소로 옮기면 같은 자리를 그 주소로 바꾸고 zip을 다시 만드세요.
 
