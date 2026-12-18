@@ -3,6 +3,7 @@
   "use strict";
 
   var FAV_KEY = "saleMoa.favorites.v1";
+  var VIEW_KEY = "salemoa.view";
   var DATA_URL = "data/sales.json";
   var ALL_BRANCH = "전체 지점";
 
@@ -17,6 +18,8 @@
     sort: "deadline",
     favOnly: false,
     allBranchOnly: false,
+    view: loadView(),
+    openId: null,
     favorites: loadFavorites()
   };
 
@@ -35,7 +38,9 @@
     branchChips: document.getElementById("branchChips"),
     branchHint: document.getElementById("branchHint"),
     allBranchFilter: document.getElementById("allBranchFilter"),
-    allBranchCount: document.getElementById("allBranchCount")
+    allBranchCount: document.getElementById("allBranchCount"),
+    viewCard: document.getElementById("viewCard"),
+    viewList: document.getElementById("viewList")
   };
 
   var ACCENT = {
@@ -57,6 +62,32 @@
 
   function saveFavorites() {
     try { localStorage.setItem(FAV_KEY, JSON.stringify(state.favorites)); } catch (e) {}
+  }
+
+  /* 보기 모드 — 카드("card") 또는 한 줄("list"), localStorage(salemoa.view)에 유지 */
+  function loadView() {
+    try {
+      var v = localStorage.getItem(VIEW_KEY);
+      return (v === "list" || v === "card") ? v : "card";
+    } catch (e) { return "card"; }
+  }
+
+  function saveView(v) {
+    try { localStorage.setItem(VIEW_KEY, v); } catch (e) {}
+  }
+
+  function syncViewButtons() {
+    if (els.viewCard) els.viewCard.setAttribute("aria-pressed", String(state.view === "card"));
+    if (els.viewList) els.viewList.setAttribute("aria-pressed", String(state.view === "list"));
+  }
+
+  function setView(v) {
+    if (state.view === v) return;
+    state.view = v;
+    state.openId = null;
+    saveView(v);
+    syncViewButtons();
+    render();
   }
 
   function branchKey(it) { return it.retailer + "|" + it.branch; }
@@ -180,10 +211,53 @@
       '</article>';
   }
 
+  function rowHTML(it) {
+    var acc = ACCENT[it.retailer] || "var(--ink)";
+    var d = daysLeft(it.end_date);
+    var ended = d < 0;
+    var dlabel = ended ? "종료" : (d === 0 ? "D-DAY" : "D-" + d);
+    var fav = isFav(it);
+    var isOpen = state.openId === it.id;
+    var detId = "det-" + it.id;
+    var flag = isAllBranches(it) ? '<span class="badge flag allb">🏢 전 지점 공통</span>' : '';
+    var sum = cleanSummary(it);
+    return '' +
+      '<article class="row' + (ended ? ' ended' : '') + (isAllBranches(it) ? ' grand' : '') +
+        '" style="--accent:' + acc + '" data-id="' + esc(it.id) +
+        '" data-start="' + esc(it.start_date) + '" data-end="' + esc(it.end_date) + '">' +
+        '<div class="row-head">' +
+          '<button type="button" class="row-main" data-row="' + esc(it.id) + '" aria-expanded="' + isOpen +
+            '" aria-controls="' + esc(detId) + '">' +
+            '<span class="row-title">' + esc(it.title) + '</span>' +
+            '<span class="row-sub">' +
+              '<span class="row-period">' + fmtDate(it.start_date) + ' ~ ' + fmtDate(it.end_date) + '</span>' +
+              '<span class="row-dday' + (d > 7 || ended ? ' calm' : '') + '">' + dlabel + '</span>' +
+              '<span class="row-caret" aria-hidden="true">▾</span>' +
+            '</span>' +
+          '</button>' +
+        '</div>' +
+        '<div class="row-detail" id="' + esc(detId) + '"' + (isOpen ? '' : ' hidden') + '>' +
+          '<div class="d-tags">' + esc(it.retailer) + ' · ' + esc(it.store_type) + ' · ' + esc(it.category) + ' ' + flag + '</div>' +
+          '<div class="d-line"><span class="d-k">지점</span>' + esc(it.branch) + '</div>' +
+          (sum ? '<div class="d-line"><span class="d-k">요약</span>' + esc(sum) + '</div>' : '') +
+          '<div class="row-acts">' +
+            '<a class="golink" href="' + esc(it.official_url) + '" target="_blank" rel="noopener nofollow">공식 페이지 →</a>' +
+            '<button class="favbtn" type="button" data-fav="' + esc(it.id) + '" aria-pressed="' + fav + '"' +
+              ' title="' + esc(it.branch) + ' 즐겨찾기">' + (fav ? "★" : "☆") + ' 지점</button>' +
+          '</div>' +
+        '</div>' +
+      '</article>';
+  }
+
   function render() {
     var list = sorted(state.items.filter(matches));
+    if (state.openId && !list.some(function (x) { return x.id === state.openId; })) {
+      state.openId = null;
+    }
+    var isList = state.view === "list";
+    els.grid.className = "grid" + (isList ? " listview" : "");
     els.grid.innerHTML = list.length
-      ? list.map(cardHTML).join("")
+      ? (isList ? list.map(rowHTML).join("") : list.map(cardHTML).join(""))
       : '<div class="empty"><strong>조건에 맞는 행사가 없습니다</strong>필터를 풀거나 다른 검색어로 찾아보세요.</div>';
     els.shown.textContent = list.length;
     var parts = [];
@@ -195,6 +269,7 @@
     if (state.favOnly) parts.push("관심 지점");
     if (state.q) parts.push('"' + state.q + '"');
     els.hint.textContent = parts.length ? parts.join(" · ") : "전체 유통사 · 전체 형태 · 전체 분류";
+    syncViewButtons();
   }
 
   function branchChip(name, count) {
@@ -329,11 +404,22 @@
 
     els.grid.addEventListener("click", function (e) {
       var b = e.target.closest("[data-fav]");
-      if (!b) return;
-      var id = b.getAttribute("data-fav");
-      var it = state.items.filter(function (x) { return x.id === id; })[0];
-      if (it) toggleFav(it);
+      if (b) {
+        var id = b.getAttribute("data-fav");
+        var it = state.items.filter(function (x) { return x.id === id; })[0];
+        if (it) toggleFav(it);
+        return;
+      }
+      var rowBtn = e.target.closest("[data-row]");
+      if (rowBtn) {
+        var rid = rowBtn.getAttribute("data-row");
+        state.openId = (state.openId === rid) ? null : rid;
+        render();
+      }
     });
+
+    if (els.viewCard) els.viewCard.addEventListener("click", function () { setView("card"); });
+    if (els.viewList) els.viewList.addEventListener("click", function () { setView("list"); });
   }
 
   function init() {
@@ -352,6 +438,7 @@
         }
         renderBranches();
         renderCounts();
+        syncViewButtons();
         render();
         bind();
       })
