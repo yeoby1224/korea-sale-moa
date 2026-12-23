@@ -1,94 +1,9 @@
 {
- "generated_at": "2026-12-23T07:54:25+09:00",
- "base_date": "2026-12-23",
+ "generated_at": "2026-12-24T08:01:10+09:00",
+ "base_date": "2026-12-24",
  "source_policy": "각 유통사 공식 홈페이지의 쇼핑 하이라이트/행사 안내 페이지만 참고하여 행사명·기간·장소만 수집",
- "count": 362,
+ "count": 413,
  "sales": [
-  {
-   "id": "ak-b2a21219",
-   "retailer": "AK플라자",
-   "store_type": "백화점",
-   "branch": "수원점",
-   "title": "크리스마스 GIFT 5% 사은",
-   "category": "전관·사은",
-   "start_date": "2026-12-18",
-   "end_date": "2026-12-23",
-   "summary": "12.18~12.23 · 수원점 · 크리스마스 GIFT 5% 사은",
-   "official_url": "https://m.akplaza.com/board/event/view?branch=&eventKind=&seq=3853&store=02",
-   "source": "AK플라자 공식 이벤트",
-   "collected_at": "2026-12-18"
-  },
-  {
-   "id": "ak-d576ad19",
-   "retailer": "AK플라자",
-   "store_type": "백화점",
-   "branch": "전 지점 공통",
-   "title": "연말 홀리데이 쇼핑 쿠폰 WEEK.1",
-   "category": "전관·사은",
-   "start_date": "2026-12-18",
-   "end_date": "2026-12-23",
-   "summary": "12.18~12.23 · 전 지점 공통 · 연말 홀리데이 쇼핑 쿠폰 WEEK.1",
-   "official_url": "https://m.akplaza.com/board/event/view?branch=&eventKind=&seq=3842&store=02",
-   "source": "AK플라자 공식 이벤트",
-   "collected_at": "2026-12-18",
-   "is_all_branches": true
-  },
-  {
-   "id": "ga-99d4ce4f",
-   "retailer": "갤러리아",
-   "store_type": "백화점",
-   "branch": "센터시티",
-   "title": "WEDNESDAY SPECIAL PRICE",
-   "category": "전관·사은",
-   "start_date": "2026-12-23",
-   "end_date": "2026-12-23",
-   "summary": "12.23~12.23 · 센터시티 · WEDNESDAY SPECIAL PRICE",
-   "official_url": "https://dept.galleria.co.kr/store-info/centercity/promotion/shopping-news/c89865?qCategory=",
-   "source": "갤러리아백화점 공식 쇼핑뉴스",
-   "collected_at": "2026-12-18"
-  },
-  {
-   "id": "ga-011bf80e",
-   "retailer": "갤러리아",
-   "store_type": "백화점",
-   "branch": "센터시티",
-   "title": "아이잗바바/손정완 이월/기획 상품전",
-   "category": "패션",
-   "start_date": "2026-12-18",
-   "end_date": "2026-12-23",
-   "summary": "12.18~12.23 · 센터시티 · 아이잗바바/손정완 이월/기획 상품전",
-   "official_url": "https://dept.galleria.co.kr/store-info/centercity/promotion/shopping-news/c89854?qCategory=",
-   "source": "갤러리아백화점 공식 쇼핑뉴스",
-   "collected_at": "2026-12-19"
-  },
-  {
-   "id": "ga-aefac49a",
-   "retailer": "갤러리아",
-   "store_type": "백화점",
-   "branch": "센터시티",
-   "title": "위글위글 크리스마스 마켓",
-   "category": "식품",
-   "start_date": "2026-12-18",
-   "end_date": "2026-12-23",
-   "summary": "12.18~12.23 · 센터시티 · 위글위글 크리스마스 마켓",
-   "official_url": "https://dept.galleria.co.kr/store-info/centercity/promotion/shopping-news/c89860?qCategory=",
-   "source": "갤러리아백화점 공식 쇼핑뉴스",
-   "collected_at": "2026-12-19"
-  },
-  {
-   "id": "ga-425e375e",
-   "retailer": "갤러리아",
-   "store_type": "백화점",
-   "branch": "센터시티",
-   "title": "지고트/잇미샤 F/W 인기상품전",
-   "category": "패션",
-   "start_date": "2026-12-18",
-   "end_date": "2026-12-23",
-   "summary": "12.18~12.23 · 센터시티 · 지고트/잇미샤 F/W 인기상품전",
-   "official_url": "https://dept.galleria.co.kr/store-info/centercity/promotion/shopping-news/c89853?qCategory=",
-   "source": "갤러리아백화점 공식 쇼핑뉴스",
-   "collected_at": "2026-12-19"
-  },
   {
    "id": "ga-10034aec",
    "retailer": "갤러리아",
@@ -1196,6 +1111,20 @@
    "collected_at": "2026-12-18"
   },
   {
+   "id": "lt-6eca7775",
+   "retailer": "롯데",
+   "store_type": "백화점",
+   "branch": "본점",
+   "title": "[나이키/아디다스] 단일 7.5%",
+   "category": "키즈·스포츠",
+   "start_date": "2026-12-18",
+   "end_date": "2026-12-25",
+   "summary": "12.18~12.25 · 본점 · [나이키/아디다스] 단일 7.5%",
+   "official_url": "https://www.lotteshopping.com/thku/thkuDetail?thkuNo=THK00000000000127631",
+   "source": "롯데백화점 공식 쇼핑 하이라이트",
+   "collected_at": "2026-12-24"
+  },
+  {
    "id": "lt-2545b5b4",
    "retailer": "롯데",
    "store_type": "백화점",
@@ -1222,6 +1151,20 @@
    "official_url": "https://www.lotteshopping.com/event/eventDetail?eventNo=ENT00000000000014051",
    "source": "롯데백화점 공식 이벤트",
    "collected_at": "2026-12-21"
+  },
+  {
+   "id": "lt-6d6cb56d",
+   "retailer": "롯데",
+   "store_type": "백화점",
+   "branch": "본점",
+   "title": "[슈즈/핸드백] 단일 7%",
+   "category": "잡화·뷰티",
+   "start_date": "2026-12-18",
+   "end_date": "2026-12-25",
+   "summary": "12.18~12.25 · 본점 · [슈즈/핸드백] 단일 7%",
+   "official_url": "https://www.lotteshopping.com/thku/thkuDetail?thkuNo=THK00000000000129283",
+   "source": "롯데백화점 공식 쇼핑 하이라이트",
+   "collected_at": "2026-12-24"
   },
   {
    "id": "lt-dc0d6787",
@@ -1449,6 +1392,34 @@
    "collected_at": "2026-12-19"
   },
   {
+   "id": "ak-bda2aa65",
+   "retailer": "AK플라자",
+   "store_type": "백화점",
+   "branch": "분당점",
+   "title": "[분당점] 식품관 10% 사은혜택",
+   "category": "식품",
+   "start_date": "2026-12-24",
+   "end_date": "2026-12-27",
+   "summary": "12.24~12.27 · 분당점 · [분당점] 식품관 10% 사은혜택",
+   "official_url": "https://m.akplaza.com/board/event/view?branch=&eventKind=&seq=3886&store=03",
+   "source": "AK플라자 공식 이벤트",
+   "collected_at": "2026-12-24"
+  },
+  {
+   "id": "ak-80c9636d",
+   "retailer": "AK플라자",
+   "store_type": "백화점",
+   "branch": "분당점",
+   "title": "[분당점] 패션/침구/생활 5% 사은혜택",
+   "category": "리빙·가전",
+   "start_date": "2026-12-24",
+   "end_date": "2026-12-27",
+   "summary": "12.24~12.27 · 분당점 · [분당점] 패션/침구/생활 5% 사은혜택",
+   "official_url": "https://m.akplaza.com/board/event/view?branch=&eventKind=&seq=3885&store=03",
+   "source": "AK플라자 공식 이벤트",
+   "collected_at": "2026-12-24"
+  },
+  {
    "id": "ak-6230054e",
    "retailer": "AK플라자",
    "store_type": "백화점",
@@ -1489,6 +1460,174 @@
    "official_url": "https://m.akplaza.com/board/event/view?branch=&eventKind=&seq=3851&store=02",
    "source": "AK플라자 공식 이벤트",
    "collected_at": "2026-12-19"
+  },
+  {
+   "id": "ak-76891f80",
+   "retailer": "AK플라자",
+   "store_type": "백화점",
+   "branch": "수원점",
+   "title": "크리스마스 GIFT 사은품 증정",
+   "category": "전관·사은",
+   "start_date": "2026-12-24",
+   "end_date": "2026-12-27",
+   "summary": "12.24~12.27 · 수원점 · 크리스마스 GIFT 사은품 증정",
+   "official_url": "https://m.akplaza.com/board/event/view?branch=&eventKind=&seq=3876&store=02",
+   "source": "AK플라자 공식 이벤트",
+   "collected_at": "2026-12-24"
+  },
+  {
+   "id": "ak-3db93269",
+   "retailer": "AK플라자",
+   "store_type": "백화점",
+   "branch": "수원점",
+   "title": "팝토피아 홀리데이 페스티벌 SPECIAL BENEFIT",
+   "category": "전관·사은",
+   "start_date": "2026-12-24",
+   "end_date": "2026-12-27",
+   "summary": "12.24~12.27 · 수원점 · 팝토피아 홀리데이 페스티벌 SPECIAL BENEFIT",
+   "official_url": "https://m.akplaza.com/board/event/view?branch=&eventKind=&seq=3887&store=02",
+   "source": "AK플라자 공식 이벤트",
+   "collected_at": "2026-12-24"
+  },
+  {
+   "id": "ak-7a4a3a33",
+   "retailer": "AK플라자",
+   "store_type": "백화점",
+   "branch": "원주점",
+   "title": "전관 합산 최대 5% 사은혜택",
+   "category": "전관·사은",
+   "start_date": "2026-12-24",
+   "end_date": "2026-12-27",
+   "summary": "12.24~12.27 · 원주점 · 전관 합산 최대 5% 사은혜택",
+   "official_url": "https://m.akplaza.com/board/event/view?branch=&eventKind=&seq=3884&store=05",
+   "source": "AK플라자 공식 이벤트",
+   "collected_at": "2026-12-24"
+  },
+  {
+   "id": "ak-ea3e9df6",
+   "retailer": "AK플라자",
+   "store_type": "백화점",
+   "branch": "평택점",
+   "title": "남성 패션 10% 사은 혜택",
+   "category": "패션",
+   "start_date": "2026-12-24",
+   "end_date": "2026-12-27",
+   "summary": "12.24~12.27 · 평택점 · 남성 패션 10% 사은 혜택",
+   "official_url": "https://m.akplaza.com/board/event/view?branch=&eventKind=&seq=3880&store=04",
+   "source": "AK플라자 공식 이벤트",
+   "collected_at": "2026-12-24"
+  },
+  {
+   "id": "ak-42706853",
+   "retailer": "AK플라자",
+   "store_type": "백화점",
+   "branch": "평택점",
+   "title": "여성 패션 10% 사은 혜택",
+   "category": "패션",
+   "start_date": "2026-12-24",
+   "end_date": "2026-12-27",
+   "summary": "12.24~12.27 · 평택점 · 여성 패션 10% 사은 혜택",
+   "official_url": "https://m.akplaza.com/board/event/view?branch=&eventKind=&seq=3878&store=04",
+   "source": "AK플라자 공식 이벤트",
+   "collected_at": "2026-12-24"
+  },
+  {
+   "id": "ak-5cf8b76a",
+   "retailer": "AK플라자",
+   "store_type": "백화점",
+   "branch": "평택점",
+   "title": "유아동 10% 사은 혜택",
+   "category": "키즈·스포츠",
+   "start_date": "2026-12-24",
+   "end_date": "2026-12-27",
+   "summary": "12.24~12.27 · 평택점 · 유아동 10% 사은 혜택",
+   "official_url": "https://m.akplaza.com/board/event/view?branch=&eventKind=&seq=3881&store=04",
+   "source": "AK플라자 공식 이벤트",
+   "collected_at": "2026-12-24"
+  },
+  {
+   "id": "ga-10f0e9e4",
+   "retailer": "갤러리아",
+   "store_type": "백화점",
+   "branch": "센터시티",
+   "title": "3F/4F 여성 ・ 5F 남성/골프 ・ 6F 스포츠/아웃도어 브랜드 갤러리아 카드 (제휴) 구매고객께 5% G캐시 적립 혜택을 드립니다",
+   "category": "키즈·스포츠",
+   "start_date": "2026-12-24",
+   "end_date": "2026-12-27",
+   "summary": "12.24~12.27 · 센터시티 · 3F/4F 여성 ・ 5F 남성/골프 ・ 6F 스포츠/아웃도어 브랜드 갤러리아 카…",
+   "official_url": "https://dept.galleria.co.kr/store-info/centercity/promotion/event/id/c90149?qCategory=",
+   "source": "갤러리아백화점 공식 이벤트",
+   "collected_at": "2026-12-24"
+  },
+  {
+   "id": "ga-5adebe95",
+   "retailer": "갤러리아",
+   "store_type": "백화점",
+   "branch": "센터시티",
+   "title": "5F AK골프 갤러리아 카드 (제휴) 구매고객께 7% G캐시 적립 혜택을 드립니다",
+   "category": "키즈·스포츠",
+   "start_date": "2026-12-24",
+   "end_date": "2026-12-27",
+   "summary": "12.24~12.27 · 센터시티 · 5F AK골프 갤러리아 카드 (제휴) 구매고객께 7% G캐시 적립 혜택을 드립니…",
+   "official_url": "https://dept.galleria.co.kr/store-info/centercity/promotion/event/id/c90151?qCategory=",
+   "source": "갤러리아백화점 공식 이벤트",
+   "collected_at": "2026-12-24"
+  },
+  {
+   "id": "ga-dc6e42d1",
+   "retailer": "갤러리아",
+   "store_type": "백화점",
+   "branch": "센터시티",
+   "title": "갤러리아 카드 (제휴) 구매고객께 10% G캐시 적립 혜택을 드립니다",
+   "category": "전관·사은",
+   "start_date": "2026-12-24",
+   "end_date": "2026-12-27",
+   "summary": "12.24~12.27 · 센터시티 · 갤러리아 카드 (제휴) 구매고객께 10% G캐시 적립 혜택을 드립니다",
+   "official_url": "https://dept.galleria.co.kr/store-info/centercity/promotion/event/id/c90150?qCategory=",
+   "source": "갤러리아백화점 공식 이벤트",
+   "collected_at": "2026-12-24"
+  },
+  {
+   "id": "ga-cf260f9c",
+   "retailer": "갤러리아",
+   "store_type": "백화점",
+   "branch": "타임월드",
+   "title": "[APP] 1만원 금액할인",
+   "category": "패션",
+   "start_date": "2026-12-24",
+   "end_date": "2026-12-27",
+   "summary": "12.24~12.27 · 타임월드 · [APP] 1만원 금액할인",
+   "official_url": "https://dept.galleria.co.kr/store-info/timeworld/promotion/event/id/c90187?qCategory=",
+   "source": "갤러리아백화점 공식 이벤트",
+   "collected_at": "2026-12-24"
+  },
+  {
+   "id": "ga-51d8856c",
+   "retailer": "갤러리아",
+   "store_type": "백화점",
+   "branch": "타임월드",
+   "title": "명품 브랜드 최대 7% 사은 혜택",
+   "category": "전관·사은",
+   "start_date": "2026-12-24",
+   "end_date": "2026-12-27",
+   "summary": "12.24~12.27 · 타임월드 · 명품 브랜드 최대 7% 사은 혜택",
+   "official_url": "https://dept.galleria.co.kr/store-info/timeworld/promotion/event/id/c90183?qCategory=",
+   "source": "갤러리아백화점 공식 이벤트",
+   "collected_at": "2026-12-24"
+  },
+  {
+   "id": "ga-fcb3a9e3",
+   "retailer": "갤러리아",
+   "store_type": "백화점",
+   "branch": "타임월드",
+   "title": "패션/잡화 브랜드 최대 5% 사은 혜택",
+   "category": "잡화·뷰티",
+   "start_date": "2026-12-24",
+   "end_date": "2026-12-27",
+   "summary": "12.24~12.27 · 타임월드 · 패션/잡화 브랜드 최대 5% 사은 혜택",
+   "official_url": "https://dept.galleria.co.kr/store-info/timeworld/promotion/event/id/c90182?qCategory=",
+   "source": "갤러리아백화점 공식 이벤트",
+   "collected_at": "2026-12-24"
   },
   {
    "id": "lt-e4edcc85",
@@ -1573,6 +1712,20 @@
    "official_url": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000579098",
    "source": "롯데백화점 공식 쇼핑 하이라이트",
    "collected_at": "2026-12-21"
+  },
+  {
+   "id": "lt-95d02045",
+   "retailer": "롯데",
+   "store_type": "백화점",
+   "branch": "본점",
+   "title": "[빌리프] 12월 프로모션",
+   "category": "잡화·뷰티",
+   "start_date": "2026-12-18",
+   "end_date": "2026-12-27",
+   "summary": "12.18~12.27 · 본점 · [빌리프] 12월 프로모션",
+   "official_url": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000580455",
+   "source": "롯데백화점 공식 쇼핑 하이라이트",
+   "collected_at": "2026-12-24"
   },
   {
    "id": "lt-b884e76e",
@@ -1743,6 +1896,48 @@
    "collected_at": "2026-12-20"
   },
   {
+   "id": "lt-3b28cf8c",
+   "retailer": "롯데",
+   "store_type": "백화점",
+   "branch": "잠실점",
+   "title": "[백화점] 남성패션/TD 7%",
+   "category": "패션",
+   "start_date": "2026-12-21",
+   "end_date": "2026-12-27",
+   "summary": "12.21~12.27 · 잠실점 · [백화점] 남성패션/TD 7%",
+   "official_url": "https://www.lotteshopping.com/thku/thkuDetail?thkuNo=THK00000000000129352",
+   "source": "롯데백화점 공식 쇼핑 하이라이트",
+   "collected_at": "2026-12-24"
+  },
+  {
+   "id": "lt-103a1072",
+   "retailer": "롯데",
+   "store_type": "백화점",
+   "branch": "잠실점",
+   "title": "[백화점] 슈즈/핸드백/잡화 7%",
+   "category": "잡화·뷰티",
+   "start_date": "2026-12-18",
+   "end_date": "2026-12-27",
+   "summary": "12.18~12.27 · 잠실점 · [백화점] 슈즈/핸드백/잡화 7%",
+   "official_url": "https://www.lotteshopping.com/thku/thkuDetail?thkuNo=THK00000000000128972",
+   "source": "롯데백화점 공식 쇼핑 하이라이트",
+   "collected_at": "2026-12-24"
+  },
+  {
+   "id": "lt-5744682e",
+   "retailer": "롯데",
+   "store_type": "백화점",
+   "branch": "잠실점",
+   "title": "[백화점] 유아동 10%",
+   "category": "키즈·스포츠",
+   "start_date": "2026-12-18",
+   "end_date": "2026-12-27",
+   "summary": "12.18~12.27 · 잠실점 · [백화점] 유아동 10%",
+   "official_url": "https://www.lotteshopping.com/thku/thkuDetail?thkuNo=THK00000000000129345",
+   "source": "롯데백화점 공식 쇼핑 하이라이트",
+   "collected_at": "2026-12-24"
+  },
+  {
    "id": "lt-de6dbbd5",
    "retailer": "롯데",
    "store_type": "백화점",
@@ -1884,6 +2079,34 @@
    "collected_at": "2026-12-15"
   },
   {
+   "id": "sf-27c02a7c",
+   "retailer": "스타필드",
+   "store_type": "쇼핑몰",
+   "branch": "하남",
+   "title": "스타필드 신한카드 장기 무이자 혜택",
+   "category": "전관·사은",
+   "start_date": "2026-12-24",
+   "end_date": "2026-12-27",
+   "summary": "12.24~12.27 · 하남 · 스타필드 신한카드 장기 무이자 혜택",
+   "official_url": "https://www.starfield.co.kr/hanam/eventBenefit/events/EV202612171329143534",
+   "source": "스타필드 공식 이벤트",
+   "collected_at": "2026-12-24"
+  },
+  {
+   "id": "sf-ef24aad5",
+   "retailer": "스타필드",
+   "store_type": "쇼핑몰",
+   "branch": "하남",
+   "title": "해외유명브랜드 구매 사은행사",
+   "category": "전관·사은",
+   "start_date": "2026-12-24",
+   "end_date": "2026-12-27",
+   "summary": "12.24~12.27 · 하남 · 해외유명브랜드 구매 사은행사",
+   "official_url": "https://www.starfield.co.kr/hanam/eventBenefit/events/EV202612220935073548",
+   "source": "스타필드 공식 이벤트",
+   "collected_at": "2026-12-24"
+  },
+  {
    "id": "ss-556af999",
    "retailer": "신세계",
    "store_type": "백화점",
@@ -1910,6 +2133,20 @@
    "official_url": "https://www.shinsegae.com/shopping/view.do?mainCd=11&pageLink=%2Fcms12%2FSC00002%2Finfo%2Fshopping%2Fbrndsingle%2F8699647_4454.txt&contentDtlCd=01&contentId=8699647&storeCd=SC00002",
    "source": "신세계백화점 공식 쇼핑 정보",
    "collected_at": "2026-12-20"
+  },
+  {
+   "id": "ss-85ab2f6a",
+   "retailer": "신세계",
+   "store_type": "백화점",
+   "branch": "강남점",
+   "title": "[신세계 제휴카드] 명품/워치/주얼리 단일 7% 신백리워드 증정",
+   "category": "잡화·뷰티",
+   "start_date": "2026-12-24",
+   "end_date": "2026-12-27",
+   "summary": "12.24~12.27 · 강남점 · [신세계 제휴카드] 명품/워치/주얼리 단일 7% 신백리워드 증정",
+   "official_url": "https://www.shinsegae.com/shopping/view.do?mainCd=04&pageLink=%2Fcms12%2FSC00002%2Finfo%2Fevent%2Fvoucher%2F8707813_4462.txt&contentDtlCd=03&contentId=8707813&storeCd=SC00002",
+   "source": "신세계백화점 공식 이벤트",
+   "collected_at": "2026-12-24"
   },
   {
    "id": "ss-688b0023",
@@ -2150,6 +2387,20 @@
    "collected_at": "2026-12-18"
   },
   {
+   "id": "hd-bb1fa922",
+   "retailer": "현대",
+   "store_type": "아울렛",
+   "branch": "가든파이브점",
+   "title": "데코 UP TO 80% OFF 크리스마스 특가 제안",
+   "category": "패션",
+   "start_date": "2026-12-23",
+   "end_date": "2026-12-27",
+   "summary": "12.23~12.27 · 가든파이브점 · 데코 UP TO 80% OFF 크리스마스 특가 제안",
+   "official_url": "https://www.ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E7502612522149&branchCd=B00175000",
+   "source": "현대백화점 공식 행사 안내",
+   "collected_at": "2026-12-24"
+  },
+  {
    "id": "hd-3bb342d9",
    "retailer": "현대",
    "store_type": "아울렛",
@@ -2162,6 +2413,20 @@
    "official_url": "https://www.ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E7502612521527&branchCd=B00175000",
    "source": "현대백화점 공식 행사 안내",
    "collected_at": "2026-12-19"
+  },
+  {
+   "id": "hd-03d75430",
+   "retailer": "현대",
+   "store_type": "아울렛",
+   "branch": "가든파이브점",
+   "title": "올리브영 올리브데이 올리브 특가",
+   "category": "패션",
+   "start_date": "2026-12-25",
+   "end_date": "2026-12-27",
+   "summary": "12.25~12.27 · 가든파이브점 · 올리브영 올리브데이 올리브 특가",
+   "official_url": "https://www.ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E7502612522098&branchCd=B00175000",
+   "source": "현대백화점 공식 행사 안내",
+   "collected_at": "2026-12-24"
   },
   {
    "id": "hd-a5c47b11",
@@ -2332,6 +2597,118 @@
    "collected_at": "2026-12-19"
   },
   {
+   "id": "hd-4d0c8d85",
+   "retailer": "현대",
+   "store_type": "아울렛",
+   "branch": "가든파이브점",
+   "title": "아웃도어 겨울 특가 상품전",
+   "category": "키즈·스포츠",
+   "start_date": "2026-12-24",
+   "end_date": "2026-12-29",
+   "summary": "12.24~12.29 · 가든파이브점 · 아웃도어 겨울 특가 상품전",
+   "official_url": "https://www.ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E7502612521905&branchCd=B00175000",
+   "source": "현대백화점 공식 행사 안내",
+   "collected_at": "2026-12-24"
+  },
+  {
+   "id": "ga-03640fdb",
+   "retailer": "갤러리아",
+   "store_type": "백화점",
+   "branch": "센터시티",
+   "title": "기비 이월상품전",
+   "category": "패션",
+   "start_date": "2026-12-24",
+   "end_date": "2026-12-30",
+   "summary": "12.24~12.30 · 센터시티 · 기비 이월상품전",
+   "official_url": "https://dept.galleria.co.kr/store-info/centercity/promotion/shopping-news/c90161?qCategory=",
+   "source": "갤러리아백화점 공식 쇼핑뉴스",
+   "collected_at": "2026-12-24"
+  },
+  {
+   "id": "ga-349beec9",
+   "retailer": "갤러리아",
+   "store_type": "백화점",
+   "branch": "센터시티",
+   "title": "보니스팍스 겨울 인기상품전",
+   "category": "패션",
+   "start_date": "2026-12-24",
+   "end_date": "2026-12-30",
+   "summary": "12.24~12.30 · 센터시티 · 보니스팍스 겨울 인기상품전",
+   "official_url": "https://dept.galleria.co.kr/store-info/centercity/promotion/shopping-news/c90162?qCategory=",
+   "source": "갤러리아백화점 공식 쇼핑뉴스",
+   "collected_at": "2026-12-24"
+  },
+  {
+   "id": "ga-1e2873f0",
+   "retailer": "갤러리아",
+   "store_type": "백화점",
+   "branch": "센터시티",
+   "title": "이새 이월상품 특가전",
+   "category": "패션",
+   "start_date": "2026-12-24",
+   "end_date": "2026-12-30",
+   "summary": "12.24~12.30 · 센터시티 · 이새 이월상품 특가전",
+   "official_url": "https://dept.galleria.co.kr/store-info/centercity/promotion/shopping-news/c90160?qCategory=",
+   "source": "갤러리아백화점 공식 쇼핑뉴스",
+   "collected_at": "2026-12-24"
+  },
+  {
+   "id": "ga-4f9797af",
+   "retailer": "갤러리아",
+   "store_type": "백화점",
+   "branch": "센터시티",
+   "title": "크로커다일레이디 겨울 이월상품전",
+   "category": "패션",
+   "start_date": "2026-12-24",
+   "end_date": "2026-12-30",
+   "summary": "12.24~12.30 · 센터시티 · 크로커다일레이디 겨울 이월상품전",
+   "official_url": "https://dept.galleria.co.kr/store-info/centercity/promotion/shopping-news/c90172?qCategory=",
+   "source": "갤러리아백화점 공식 쇼핑뉴스",
+   "collected_at": "2026-12-24"
+  },
+  {
+   "id": "ga-b6e01528",
+   "retailer": "갤러리아",
+   "store_type": "백화점",
+   "branch": "센터시티",
+   "title": "탠디 특가상품전",
+   "category": "패션",
+   "start_date": "2026-12-24",
+   "end_date": "2026-12-30",
+   "summary": "12.24~12.30 · 센터시티 · 탠디 특가상품전",
+   "official_url": "https://dept.galleria.co.kr/store-info/centercity/promotion/shopping-news/c90164?qCategory=",
+   "source": "갤러리아백화점 공식 쇼핑뉴스",
+   "collected_at": "2026-12-24"
+  },
+  {
+   "id": "ga-e8dbc106",
+   "retailer": "갤러리아",
+   "store_type": "백화점",
+   "branch": "센터시티",
+   "title": "페세리코 프리미엄 이월 특별전",
+   "category": "패션",
+   "start_date": "2026-12-24",
+   "end_date": "2026-12-30",
+   "summary": "12.24~12.30 · 센터시티 · 페세리코 프리미엄 이월 특별전",
+   "official_url": "https://dept.galleria.co.kr/store-info/centercity/promotion/shopping-news/c90163?qCategory=",
+   "source": "갤러리아백화점 공식 쇼핑뉴스",
+   "collected_at": "2026-12-24"
+  },
+  {
+   "id": "lt-3aaaa5ac",
+   "retailer": "롯데",
+   "store_type": "백화점",
+   "branch": "잠실점",
+   "title": "[듀오링고] Pop-Up",
+   "category": "전관·사은",
+   "start_date": "2026-12-21",
+   "end_date": "2026-12-30",
+   "summary": "12.21~12.30 · 잠실점 · [듀오링고] Pop-Up",
+   "official_url": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000575789",
+   "source": "롯데백화점 공식 쇼핑 하이라이트",
+   "collected_at": "2026-12-24"
+  },
+  {
    "id": "lt-9d5335d8",
    "retailer": "롯데",
    "store_type": "백화점",
@@ -2486,6 +2863,21 @@
    "collected_at": "2026-12-15"
   },
   {
+   "id": "ak-f006170d",
+   "retailer": "AK플라자",
+   "store_type": "백화점",
+   "branch": "전 지점 공통",
+   "title": "연말 홀리데이 쇼핑 쿠폰 WEEK.2",
+   "category": "전관·사은",
+   "start_date": "2026-12-24",
+   "end_date": "2026-12-31",
+   "summary": "12.24~12.31 · 전 지점 공통 · 연말 홀리데이 쇼핑 쿠폰 WEEK.2",
+   "official_url": "https://m.akplaza.com/board/event/view?branch=&eventKind=&seq=3843&store=02",
+   "source": "AK플라자 공식 이벤트",
+   "collected_at": "2026-12-24",
+   "is_all_branches": true
+  },
+  {
    "id": "ak-e63ae1ca",
    "retailer": "AK플라자",
    "store_type": "백화점",
@@ -2515,6 +2907,20 @@
    "collected_at": "2026-12-15"
   },
   {
+   "id": "ak-e2088bfa",
+   "retailer": "AK플라자",
+   "store_type": "백화점",
+   "branch": "평택점",
+   "title": "전 브랜드 5% 사은 혜택",
+   "category": "전관·사은",
+   "start_date": "2026-12-24",
+   "end_date": "2026-12-31",
+   "summary": "12.24~12.31 · 평택점 · 전 브랜드 5% 사은 혜택",
+   "official_url": "https://m.akplaza.com/board/event/view?branch=&eventKind=&seq=3877&store=04",
+   "source": "AK플라자 공식 이벤트",
+   "collected_at": "2026-12-24"
+  },
+  {
    "id": "ga-2b5f1b5f",
    "retailer": "갤러리아",
    "store_type": "백화점",
@@ -2527,6 +2933,20 @@
    "official_url": "https://dept.galleria.co.kr/store-info/centercity/promotion/event/id/c89866?qCategory=",
    "source": "갤러리아백화점 공식 이벤트",
    "collected_at": "2026-12-19"
+  },
+  {
+   "id": "ga-5819f265",
+   "retailer": "갤러리아",
+   "store_type": "백화점",
+   "branch": "센터시티",
+   "title": "Lee/ABF.Z 이월상품전",
+   "category": "패션",
+   "start_date": "2026-12-25",
+   "end_date": "2026-12-31",
+   "summary": "12.25~12.31 · 센터시티 · Lee/ABF.Z 이월상품전",
+   "official_url": "https://dept.galleria.co.kr/store-info/centercity/promotion/shopping-news/c90157?qCategory=",
+   "source": "갤러리아백화점 공식 쇼핑뉴스",
+   "collected_at": "2026-12-24"
   },
   {
    "id": "ga-3d8d3a30",
@@ -2557,6 +2977,20 @@
    "collected_at": "2026-12-15"
   },
   {
+   "id": "ga-a857c3f0",
+   "retailer": "갤러리아",
+   "store_type": "백화점",
+   "branch": "센터시티",
+   "title": "닥스침구/소프라움 2026 연말 상품전",
+   "category": "리빙·가전",
+   "start_date": "2026-12-25",
+   "end_date": "2026-12-31",
+   "summary": "12.25~12.31 · 센터시티 · 닥스침구/소프라움 2026 연말 상품전",
+   "official_url": "https://dept.galleria.co.kr/store-info/centercity/promotion/shopping-news/c90169?qCategory=",
+   "source": "갤러리아백화점 공식 쇼핑뉴스",
+   "collected_at": "2026-12-24"
+  },
+  {
    "id": "ga-9ccefb3b",
    "retailer": "갤러리아",
    "store_type": "백화점",
@@ -2585,6 +3019,20 @@
    "collected_at": "2026-12-15"
   },
   {
+   "id": "ga-964ae9fc",
+   "retailer": "갤러리아",
+   "store_type": "백화점",
+   "branch": "센터시티",
+   "title": "베네통코리아 그룹전",
+   "category": "패션",
+   "start_date": "2026-12-24",
+   "end_date": "2026-12-31",
+   "summary": "12.24~12.31 · 센터시티 · 베네통코리아 그룹전",
+   "official_url": "https://dept.galleria.co.kr/store-info/centercity/promotion/shopping-news/c90159?qCategory=",
+   "source": "갤러리아백화점 공식 쇼핑뉴스",
+   "collected_at": "2026-12-24"
+  },
+  {
    "id": "ga-f24885bb",
    "retailer": "갤러리아",
    "store_type": "백화점",
@@ -2611,6 +3059,20 @@
    "official_url": "https://dept.galleria.co.kr/store-info/centercity/promotion/shopping-news/c89849?qCategory=",
    "source": "갤러리아백화점 공식 쇼핑뉴스",
    "collected_at": "2026-12-19"
+  },
+  {
+   "id": "ga-281630da",
+   "retailer": "갤러리아",
+   "store_type": "백화점",
+   "branch": "센터시티",
+   "title": "포항 직송 양준혁 대방어",
+   "category": "식품",
+   "start_date": "2026-12-25",
+   "end_date": "2026-12-31",
+   "summary": "12.25~12.31 · 센터시티 · 포항 직송 양준혁 대방어",
+   "official_url": "https://dept.galleria.co.kr/store-info/centercity/promotion/shopping-news/c90176?qCategory=",
+   "source": "갤러리아백화점 공식 쇼핑뉴스",
+   "collected_at": "2026-12-24"
   },
   {
    "id": "ga-62c400b1",
@@ -2711,6 +3173,34 @@
    "collected_at": "2026-12-15"
   },
   {
+   "id": "lt-d3dbc0e3",
+   "retailer": "롯데",
+   "store_type": "백화점",
+   "branch": "본점",
+   "title": "[2027 명동스퀘어] 더카운트다운 : LIGHT ON",
+   "category": "전관·사은",
+   "start_date": "2026-12-26",
+   "end_date": "2026-12-31",
+   "summary": "12.26~12.31 · 본점 · [2027 명동스퀘어] 더카운트다운 : LIGHT ON",
+   "official_url": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000571725",
+   "source": "롯데백화점 공식 쇼핑 하이라이트",
+   "collected_at": "2026-12-24"
+  },
+  {
+   "id": "lt-7fb7d6a9",
+   "retailer": "롯데",
+   "store_type": "백화점",
+   "branch": "본점",
+   "title": "[GOLDPANG] NOW OPEN",
+   "category": "전관·사은",
+   "start_date": "2026-12-21",
+   "end_date": "2026-12-31",
+   "summary": "12.21~12.31 · 본점 · [GOLDPANG] NOW OPEN",
+   "official_url": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000582588",
+   "source": "롯데백화점 공식 쇼핑 하이라이트",
+   "collected_at": "2026-12-24"
+  },
+  {
    "id": "lt-0c591112",
    "retailer": "롯데",
    "store_type": "백화점",
@@ -2739,6 +3229,20 @@
    "collected_at": "2026-12-21"
   },
   {
+   "id": "lt-8e4bbcdc",
+   "retailer": "롯데",
+   "store_type": "백화점",
+   "branch": "본점",
+   "title": "[Special Gift] 헤이예티 키링 증정",
+   "category": "잡화·뷰티",
+   "start_date": "2026-12-14",
+   "end_date": "2026-12-31",
+   "summary": "12.14~12.31 · 본점 · [Special Gift] 헤이예티 키링 증정",
+   "official_url": "https://www.lotteshopping.com/thku/thkuDetail?thkuNo=THK00000000000128740",
+   "source": "롯데백화점 공식 쇼핑 하이라이트",
+   "collected_at": "2026-12-24"
+  },
+  {
    "id": "lt-3ff3e1e8",
    "retailer": "롯데",
    "store_type": "백화점",
@@ -2751,6 +3255,20 @@
    "official_url": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000580651",
    "source": "롯데백화점 공식 쇼핑 하이라이트",
    "collected_at": "2026-12-19"
+  },
+  {
+   "id": "lt-89738be4",
+   "retailer": "롯데",
+   "store_type": "백화점",
+   "branch": "본점",
+   "title": "[다이슨] 단일 10%",
+   "category": "리빙·가전",
+   "start_date": "2026-12-24",
+   "end_date": "2026-12-31",
+   "summary": "12.24~12.31 · 본점 · [다이슨] 단일 10%",
+   "official_url": "https://www.lotteshopping.com/thku/thkuDetail?thkuNo=THK00000000000129778",
+   "source": "롯데백화점 공식 쇼핑 하이라이트",
+   "collected_at": "2026-12-24"
   },
   {
    "id": "lt-035f98ce",
@@ -3019,6 +3537,20 @@
    "collected_at": "2026-12-21"
   },
   {
+   "id": "lt-4480ee9b",
+   "retailer": "롯데",
+   "store_type": "백화점",
+   "branch": "본점",
+   "title": "[크리드] 12월 홀리데이 프로모션",
+   "category": "잡화·뷰티",
+   "start_date": "2026-12-18",
+   "end_date": "2026-12-31",
+   "summary": "12.18~12.31 · 본점 · [크리드] 12월 홀리데이 프로모션",
+   "official_url": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000581095",
+   "source": "롯데백화점 공식 쇼핑 하이라이트",
+   "collected_at": "2026-12-24"
+  },
+  {
    "id": "lt-84810a25",
    "retailer": "롯데",
    "store_type": "아울렛",
@@ -3185,6 +3717,20 @@
    "official_url": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000580379",
    "source": "롯데백화점 공식 쇼핑 하이라이트",
    "collected_at": "2026-12-20"
+  },
+  {
+   "id": "lt-934cb7f6",
+   "retailer": "롯데",
+   "store_type": "백화점",
+   "branch": "잠실점",
+   "title": "[더 그랜드 홀리데이 다이닝] 연말 모임 PLACE",
+   "category": "식품",
+   "start_date": "2026-12-11",
+   "end_date": "2026-12-31",
+   "summary": "12.11~12.31 · 잠실점 · [더 그랜드 홀리데이 다이닝] 연말 모임 PLACE",
+   "official_url": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000580240",
+   "source": "롯데백화점 공식 쇼핑 하이라이트",
+   "collected_at": "2026-12-24"
   },
   {
    "id": "lt-dd92ce62",
@@ -3479,6 +4025,20 @@
    "official_url": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000574694",
    "source": "롯데백화점 공식 쇼핑 하이라이트",
    "collected_at": "2026-12-21"
+  },
+  {
+   "id": "lt-dfc69cc1",
+   "retailer": "롯데",
+   "store_type": "백화점",
+   "branch": "잠실점",
+   "title": "[에비뉴엘_B1F] 스킴스 7%",
+   "category": "전관·사은",
+   "start_date": "2026-12-23",
+   "end_date": "2026-12-31",
+   "summary": "12.23~12.31 · 잠실점 · [에비뉴엘_B1F] 스킴스 7%",
+   "official_url": "https://www.lotteshopping.com/thku/thkuDetail?thkuNo=THK00000000000128880",
+   "source": "롯데백화점 공식 쇼핑 하이라이트",
+   "collected_at": "2026-12-24"
   },
   {
    "id": "lt-b8a973f2",
@@ -4033,6 +4593,20 @@
    "collected_at": "2026-12-19"
   },
   {
+   "id": "ss-6c61c7b1",
+   "retailer": "신세계",
+   "store_type": "백화점",
+   "branch": "강남점",
+   "title": "신세계 마켓 스페셜 위크",
+   "category": "식품",
+   "start_date": "2026-12-24",
+   "end_date": "2026-12-31",
+   "summary": "12.24~12.31 · 강남점 · 신세계 마켓 스페셜 위크",
+   "official_url": "https://www.shinsegae.com/shopping/view.do?mainCd=11&pageLink=%2Fcms12%2FSC00002%2Finfo%2Ftheme%2F8709389_4465.txt&contentDtlCd=06&contentId=8709389&storeCd=SC00002",
+   "source": "신세계백화점 공식 이벤트",
+   "collected_at": "2026-12-24"
+  },
+  {
    "id": "ss-c4356000",
    "retailer": "신세계",
    "store_type": "백화점",
@@ -4297,6 +4871,20 @@
    "official_url": "https://www.ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E7502612519592&branchCd=B00175000",
    "source": "현대백화점 공식 행사 안내",
    "collected_at": "2026-12-15"
+  },
+  {
+   "id": "hd-9d23044e",
+   "retailer": "현대",
+   "store_type": "아울렛",
+   "branch": "가든파이브점",
+   "title": "폴햄키즈/모이모키 겨울의류 특가전 UP TO 50% OFF",
+   "category": "키즈·스포츠",
+   "start_date": "2026-12-25",
+   "end_date": "2026-12-31",
+   "summary": "12.25~12.31 · 가든파이브점 · 폴햄키즈/모이모키 겨울의류 특가전 UP TO 50% OFF",
+   "official_url": "https://www.ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E7502612522159&branchCd=B00175000",
+   "source": "현대백화점 공식 행사 안내",
+   "collected_at": "2026-12-24"
   },
   {
    "id": "hd-2c653cc4",
@@ -4679,6 +5267,20 @@
    "collected_at": "2026-12-15"
   },
   {
+   "id": "lt-c3c82b67",
+   "retailer": "롯데",
+   "store_type": "백화점",
+   "branch": "본점",
+   "title": "[MONTANA] 덴마크 모듈 가구 팝업",
+   "category": "리빙·가전",
+   "start_date": "2026-12-24",
+   "end_date": "2027-01-07",
+   "summary": "12.24~2027.01.07 · 본점 · [MONTANA] 덴마크 모듈 가구 팝업",
+   "official_url": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000582284",
+   "source": "롯데백화점 공식 쇼핑 하이라이트",
+   "collected_at": "2026-12-24"
+  },
+  {
    "id": "lt-eaf8a78a",
    "retailer": "롯데",
    "store_type": "백화점",
@@ -4721,6 +5323,48 @@
    "collected_at": "2026-12-20"
   },
   {
+   "id": "ss-2059bfa5",
+   "retailer": "신세계",
+   "store_type": "백화점",
+   "branch": "강남점",
+   "title": "불가리 비제로원 익스피리언스 팝업",
+   "category": "전관·사은",
+   "start_date": "2026-12-24",
+   "end_date": "2027-01-10",
+   "summary": "12.24~2027.01.10 · 강남점 · 불가리 비제로원 익스피리언스 팝업",
+   "official_url": "https://www.shinsegae.com/shopping/view.do?mainCd=11&pageLink=%2Fcms12%2FSC00002%2Finfo%2Ftheme%2F8705790_4465.txt&contentDtlCd=06&contentId=8705790&storeCd=SC00002",
+   "source": "신세계백화점 공식 이벤트",
+   "collected_at": "2026-12-24"
+  },
+  {
+   "id": "ss-f3309a84",
+   "retailer": "신세계",
+   "store_type": "아울렛",
+   "branch": "부산점",
+   "title": "LUXURY SUPER MONTH",
+   "category": "전관·사은",
+   "start_date": "2026-12-23",
+   "end_date": "2027-01-10",
+   "summary": "12.23~2027.01.10 · 부산점 · LUXURY SUPER MONTH",
+   "official_url": "https://www.premiumoutlets.co.kr/rpage/shopping-info/event/offline-detail/11826/03",
+   "source": "신세계사이먼 프리미엄아울렛 공식 이벤트",
+   "collected_at": "2026-12-24"
+  },
+  {
+   "id": "ss-145be54e",
+   "retailer": "신세계",
+   "store_type": "아울렛",
+   "branch": "여주점",
+   "title": "LUXURY SUPER MONTH",
+   "category": "전관·사은",
+   "start_date": "2026-12-23",
+   "end_date": "2027-01-10",
+   "summary": "12.23~2027.01.10 · 여주점 · LUXURY SUPER MONTH",
+   "official_url": "https://www.premiumoutlets.co.kr/rpage/shopping-info/event/offline-detail/11826/01",
+   "source": "신세계사이먼 프리미엄아울렛 공식 이벤트",
+   "collected_at": "2026-12-24"
+  },
+  {
    "id": "lt-70e3502e",
    "retailer": "롯데",
    "store_type": "백화점",
@@ -4735,6 +5379,20 @@
    "collected_at": "2026-12-20"
   },
   {
+   "id": "lt-74590bfd",
+   "retailer": "롯데",
+   "store_type": "백화점",
+   "branch": "본점",
+   "title": "[내셔널지오그래픽] WINTER OUTER FESTA",
+   "category": "키즈·스포츠",
+   "start_date": "2026-12-23",
+   "end_date": "2027-01-17",
+   "summary": "12.23~2027.01.17 · 본점 · [내셔널지오그래픽] WINTER OUTER FESTA",
+   "official_url": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000582632",
+   "source": "롯데백화점 공식 쇼핑 하이라이트",
+   "collected_at": "2026-12-24"
+  },
+  {
    "id": "lt-8bd348d1",
    "retailer": "롯데",
    "store_type": "백화점",
@@ -4747,6 +5405,20 @@
    "official_url": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000581786",
    "source": "롯데백화점 공식 쇼핑 하이라이트",
    "collected_at": "2026-12-20"
+  },
+  {
+   "id": "lt-52c63122",
+   "retailer": "롯데",
+   "store_type": "백화점",
+   "branch": "잠실점",
+   "title": "[내셔널지오그래픽] 윈터 아우터 페스타",
+   "category": "키즈·스포츠",
+   "start_date": "2026-12-23",
+   "end_date": "2027-01-17",
+   "summary": "12.23~2027.01.17 · 잠실점 · [내셔널지오그래픽] 윈터 아우터 페스타",
+   "official_url": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000582515",
+   "source": "롯데백화점 공식 쇼핑 하이라이트",
+   "collected_at": "2026-12-24"
   },
   {
    "id": "sf-35f24357",
@@ -4789,6 +5461,20 @@
    "official_url": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000579791",
    "source": "롯데백화점 공식 쇼핑 하이라이트",
    "collected_at": "2026-12-21"
+  },
+  {
+   "id": "lt-62677159",
+   "retailer": "롯데",
+   "store_type": "백화점",
+   "branch": "본점",
+   "title": "[봄소와] Make Your Own Sofa",
+   "category": "리빙·가전",
+   "start_date": "2026-12-28",
+   "end_date": "2027-01-31",
+   "summary": "12.28~2027.01.31 · 본점 · [봄소와] Make Your Own Sofa",
+   "official_url": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000582249",
+   "source": "롯데백화점 공식 쇼핑 하이라이트",
+   "collected_at": "2026-12-24"
   },
   {
    "id": "lt-32a6f6b8",
@@ -5029,6 +5715,34 @@
    "official_url": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000574591",
    "source": "롯데백화점 공식 쇼핑 하이라이트",
    "collected_at": "2026-12-20"
+  },
+  {
+   "id": "ga-fa24f19c",
+   "retailer": "갤러리아",
+   "store_type": "백화점",
+   "branch": "센터시티",
+   "title": "프리스비 크리스마스 GIFT",
+   "category": "패션",
+   "start_date": "2026-11-19",
+   "end_date": "2027-03-19",
+   "summary": "11.19~2027.03.19 · 센터시티 · 프리스비 크리스마스 GIFT",
+   "official_url": "https://dept.galleria.co.kr/store-info/centercity/promotion/shopping-news/c90153?qCategory=",
+   "source": "갤러리아백화점 공식 쇼핑뉴스",
+   "collected_at": "2026-12-24"
+  },
+  {
+   "id": "lt-59688019",
+   "retailer": "롯데",
+   "store_type": "백화점",
+   "branch": "잠실점",
+   "title": "[스킴스] Pop-Up Open",
+   "category": "전관·사은",
+   "start_date": "2026-12-23",
+   "end_date": "2027-03-25",
+   "summary": "12.23~2027.03.25 · 잠실점 · [스킴스] Pop-Up Open",
+   "official_url": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000580848",
+   "source": "롯데백화점 공식 쇼핑 하이라이트",
+   "collected_at": "2026-12-24"
   },
   {
    "id": "ss-5e65f5e1",
