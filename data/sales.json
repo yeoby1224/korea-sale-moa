@@ -1,65 +1,9 @@
 {
- "generated_at": "2026-12-26T07:58:13+09:00",
- "base_date": "2026-12-26",
+ "generated_at": "2026-12-27T07:58:16+09:00",
+ "base_date": "2026-12-27",
  "source_policy": "각 유통사 공식 홈페이지의 쇼핑 하이라이트/행사 안내 페이지만 참고하여 행사명·기간·장소만 수집",
- "count": 425,
+ "count": 424,
  "sales": [
-  {
-   "id": "lt-d596c209",
-   "retailer": "롯데",
-   "store_type": "백화점",
-   "branch": "본점",
-   "title": "[코치] Holiday 상품권 프로모션",
-   "category": "전관·사은",
-   "start_date": "2026-12-18",
-   "end_date": "2026-12-26",
-   "summary": "12.18~12.26 · 본점 · [코치] Holiday 상품권 프로모션",
-   "official_url": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000581809",
-   "source": "롯데백화점 공식 쇼핑 하이라이트",
-   "collected_at": "2026-12-19"
-  },
-  {
-   "id": "lt-ddc58cee",
-   "retailer": "롯데",
-   "store_type": "백화점",
-   "branch": "잠실점",
-   "title": "[캘빈클라인 언더웨어] Season Off 20-30%",
-   "category": "패션",
-   "start_date": "2026-12-10",
-   "end_date": "2026-12-26",
-   "summary": "12.10~12.26 · 잠실점 · [캘빈클라인 언더웨어] Season Off 20-30%",
-   "official_url": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000581262",
-   "source": "롯데백화점 공식 쇼핑 하이라이트",
-   "collected_at": "2026-12-20"
-  },
-  {
-   "id": "sf-02ca5df9",
-   "retailer": "스타필드",
-   "store_type": "쇼핑몰",
-   "branch": "수원",
-   "title": "12월 키즈프로그램",
-   "category": "키즈·스포츠",
-   "start_date": "2026-12-05",
-   "end_date": "2026-12-26",
-   "summary": "12.05·12.12·12.19·12.25·12.26 · 수원 · 키즈 프로그램",
-   "official_url": "https://www.starfield.co.kr/suwon/eventBenefit/events/EV202611301748113408",
-   "source": "스타필드 공식 이벤트",
-   "collected_at": "2026-12-15"
-  },
-  {
-   "id": "ss-b9d8d9c5",
-   "retailer": "신세계",
-   "store_type": "백화점",
-   "branch": "강남점",
-   "title": "[COACH] F/W 신상품 제안",
-   "category": "패션",
-   "start_date": "2026-12-18",
-   "end_date": "2026-12-26",
-   "summary": "12.18~12.26 · 강남점 · [COACH] F/W 신상품 제안",
-   "official_url": "https://www.shinsegae.com/shopping/view.do?mainCd=11&pageLink=%2Fcms12%2FSC00002%2Finfo%2Fshopping%2Fbrndsingle%2F8706343_4454.txt&contentDtlCd=01&contentId=8706343&storeCd=SC00002",
-   "source": "신세계백화점 공식 쇼핑 정보",
-   "collected_at": "2026-12-19"
-  },
   {
    "id": "ak-a03bc679",
    "retailer": "AK플라자",
@@ -3214,6 +3158,20 @@
    "collected_at": "2026-12-21"
   },
   {
+   "id": "lt-39a744d7",
+   "retailer": "롯데",
+   "store_type": "백화점",
+   "branch": "잠실점",
+   "title": "[크록스] 2026 YEAR-END BIG SALE",
+   "category": "패션",
+   "start_date": "2026-12-25",
+   "end_date": "2026-12-31",
+   "summary": "12.25~12.31 · 잠실점 · [크록스] 2026 YEAR-END BIG SALE",
+   "official_url": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000581898",
+   "source": "롯데백화점 공식 쇼핑 하이라이트",
+   "collected_at": "2026-12-27"
+  },
+  {
    "id": "lt-22f40411",
    "retailer": "롯데",
    "store_type": "백화점",
@@ -4986,6 +4944,20 @@
    "collected_at": "2026-12-18"
   },
   {
+   "id": "lt-771fca54",
+   "retailer": "롯데",
+   "store_type": "백화점",
+   "branch": "본점",
+   "title": "[몰랑이수] Pop-Up",
+   "category": "전관·사은",
+   "start_date": "2026-12-26",
+   "end_date": "2027-01-03",
+   "summary": "12.26~2027.01.03 · 본점 · [몰랑이수] Pop-Up",
+   "official_url": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000582311",
+   "source": "롯데백화점 공식 쇼핑 하이라이트",
+   "collected_at": "2026-12-27"
+  },
+  {
    "id": "lt-f9e4c016",
    "retailer": "롯데",
    "store_type": "백화점",
@@ -5755,6 +5727,20 @@
    "official_url": "https://www.starfield.co.kr/suwon/eventBenefit/events/EV202610220937313040",
    "source": "스타필드 공식 이벤트",
    "collected_at": "2026-12-15"
+  },
+  {
+   "id": "ss-93a4ab8c",
+   "retailer": "신세계",
+   "store_type": "아울렛",
+   "branch": "부산점",
+   "title": "GIANT SANTA VILLAGE",
+   "category": "전관·사은",
+   "start_date": "2026-11-20",
+   "end_date": "2027-01-31",
+   "summary": "11.20~2027.01.31 · 부산점 · GIANT SANTA VILLAGE",
+   "official_url": "https://www.premiumoutlets.co.kr/rpage/shopping-info/event/offline-detail/11485/03",
+   "source": "신세계사이먼 프리미엄아울렛 공식 이벤트",
+   "collected_at": "2026-12-27"
   },
   {
    "id": "ss-9076becf",
