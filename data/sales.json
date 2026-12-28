@@ -1,51 +1,9 @@
 {
- "generated_at": "2026-12-28T07:58:35+09:00",
- "base_date": "2026-12-28",
+ "generated_at": "2026-12-29T08:22:24+09:00",
+ "base_date": "2026-12-29",
  "source_policy": "각 유통사 공식 홈페이지의 쇼핑 하이라이트/행사 안내 페이지만 참고하여 행사명·기간·장소만 수집",
- "count": 322,
+ "count": 325,
  "sales": [
-  {
-   "id": "lt-667de637",
-   "retailer": "롯데",
-   "store_type": "백화점",
-   "branch": "본점",
-   "title": "[록시땅] 12월 프로모션",
-   "category": "잡화·뷰티",
-   "start_date": "2026-12-01",
-   "end_date": "2026-12-28",
-   "summary": "12.01~12.28 · 본점 · [록시땅] 12월 프로모션",
-   "official_url": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000568948",
-   "source": "롯데백화점 공식 쇼핑 하이라이트",
-   "collected_at": "2026-12-21"
-  },
-  {
-   "id": "lt-e864b6ec",
-   "retailer": "롯데",
-   "store_type": "백화점",
-   "branch": "잠실점",
-   "title": "[스타쉽 시즌그리팅] Pop-Up",
-   "category": "전관·사은",
-   "start_date": "2026-12-17",
-   "end_date": "2026-12-28",
-   "summary": "12.17~12.28 · 잠실점 · [스타쉽 시즌그리팅] Pop-Up",
-   "official_url": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000581457",
-   "source": "롯데백화점 공식 쇼핑 하이라이트",
-   "collected_at": "2026-12-20"
-  },
-  {
-   "id": "lt-a32d2b3b",
-   "retailer": "롯데",
-   "store_type": "백화점",
-   "branch": "잠실점",
-   "title": "올가에서 준비한 따뜻한 연말 홈파티",
-   "category": "식품",
-   "start_date": "2026-12-18",
-   "end_date": "2026-12-28",
-   "summary": "12.18~12.28 · 잠실점 · 올가에서 준비한 따뜻한 연말 홈파티",
-   "official_url": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000581934",
-   "source": "롯데백화점 공식 쇼핑 하이라이트",
-   "collected_at": "2026-12-20"
-  },
   {
    "id": "lt-c3700699",
    "retailer": "롯데",
@@ -143,6 +101,48 @@
    "official_url": "https://www.ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E7502612521905&branchCd=B00175000",
    "source": "현대백화점 공식 행사 안내",
    "collected_at": "2026-12-24"
+  },
+  {
+   "id": "hd-ed66a1e2",
+   "retailer": "현대",
+   "store_type": "백화점",
+   "branch": "울산점",
+   "title": "12.29(화) 단 하루, CAFE H 음료 1잔 증정",
+   "category": "전관·사은",
+   "start_date": "2026-12-29",
+   "end_date": "2026-12-29",
+   "summary": "12.29~12.29 · 울산점 · 12.29(화) 단 하루, CAFE H 음료 1잔 증정",
+   "official_url": "https://www.ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E2902612523075&branchCd=B00129000",
+   "source": "현대백화점 공식 행사 안내",
+   "collected_at": "2026-12-29"
+  },
+  {
+   "id": "hd-2e5b61b5",
+   "retailer": "현대",
+   "store_type": "백화점",
+   "branch": "울산점",
+   "title": "12.29(화) 단 하루, H.Point 5,000P 증정",
+   "category": "전관·사은",
+   "start_date": "2026-12-29",
+   "end_date": "2026-12-29",
+   "summary": "12.29~12.29 · 울산점 · 12.29(화) 단 하루, H.Point 5,000P 증정",
+   "official_url": "https://www.ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E2902612523079&branchCd=B00129000",
+   "source": "현대백화점 공식 행사 안내",
+   "collected_at": "2026-12-29"
+  },
+  {
+   "id": "hd-730182f0",
+   "retailer": "현대",
+   "store_type": "백화점",
+   "branch": "울산점",
+   "title": "12.29(화) 단 하루, 현대식품관 신규 브랜드 할인 쿠폰",
+   "category": "식품",
+   "start_date": "2026-12-29",
+   "end_date": "2026-12-29",
+   "summary": "12.29~12.29 · 울산점 · 12.29(화) 단 하루, 현대식품관 신규 브랜드 할인 쿠폰",
+   "official_url": "https://www.ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E2902612523457&branchCd=B00129000",
+   "source": "현대백화점 공식 행사 안내",
+   "collected_at": "2026-12-29"
   },
   {
    "id": "ga-03640fdb",
@@ -3585,6 +3585,20 @@
    "collected_at": "2026-12-21"
   },
   {
+   "id": "ss-91441905",
+   "retailer": "신세계",
+   "store_type": "백화점",
+   "branch": "강남점",
+   "title": "[MLB] 스페셜 위크",
+   "category": "키즈·스포츠",
+   "start_date": "2026-12-25",
+   "end_date": "2027-01-03",
+   "summary": "12.25~2027.01.03 · 강남점 · [MLB] 스페셜 위크",
+   "official_url": "https://www.shinsegae.com/shopping/view.do?mainCd=02&pageLink=%2Fcms12%2FSC00002%2Finfo%2Fshopping%2Fbrndsingle%2F8710603_4454.txt&contentDtlCd=01&contentId=8710603&storeCd=SC00002",
+   "source": "신세계백화점 공식 쇼핑 정보",
+   "collected_at": "2026-12-29"
+  },
+  {
    "id": "ss-d49eec43",
    "retailer": "신세계",
    "store_type": "백화점",
@@ -4131,6 +4145,20 @@
    "collected_at": "2026-12-15"
   },
   {
+   "id": "ss-4c1fb2d7",
+   "retailer": "신세계",
+   "store_type": "백화점",
+   "branch": "강남점",
+   "title": "설 선물 사전예약",
+   "category": "식품",
+   "start_date": "2026-12-28",
+   "end_date": "2027-01-17",
+   "summary": "12.28~2027.01.17 · 강남점 · 설 선물 사전예약",
+   "official_url": "https://www.shinsegae.com/shopping/view.do?mainCd=11&pageLink=%2Fcms12%2FSC00002%2Finfo%2Ftheme%2F8711936_4465.txt&contentDtlCd=06&contentId=8711936&storeCd=SC00002",
+   "source": "신세계백화점 공식 쇼핑 정보",
+   "collected_at": "2026-12-29"
+  },
+  {
    "id": "lt-c5ba2aa3",
    "retailer": "롯데",
    "store_type": "백화점",
@@ -4411,6 +4439,20 @@
    "official_url": "https://www.shinsegae.com/shopping/view.do?mainCd=11&pageLink=%2Fcms12%2FSC00002%2Finfo%2Ftheme%2F8695654_4465.txt&contentDtlCd=06&contentId=8695654&storeCd=SC00002",
    "source": "신세계백화점 공식 이벤트",
    "collected_at": "2026-12-19"
+  },
+  {
+   "id": "ss-6ba4afda",
+   "retailer": "신세계",
+   "store_type": "백화점",
+   "branch": "센텀시티",
+   "title": "[삼성전자] 스페셜 데이",
+   "category": "리빙·가전",
+   "start_date": "2026-12-28",
+   "end_date": "2027-02-15",
+   "summary": "12.28~2027.02.15 · 센텀시티 · [삼성전자] 스페셜 데이",
+   "official_url": "https://www.shinsegae.com/shopping/view.do?mainCd=02&pageLink=%2Fcms12%2FSC00008%2Finfo%2Fshopping%2Fbrndsingle%2F8711220_4553.txt&contentDtlCd=01&contentId=8711220&storeCd=SC00008",
+   "source": "신세계백화점 공식 쇼핑 정보",
+   "collected_at": "2026-12-29"
   },
   {
    "id": "lt-cfd6af2f",
